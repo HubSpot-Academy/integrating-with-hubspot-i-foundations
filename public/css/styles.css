@@ -1,0 +1,127 @@
+/* Apply a simple reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column; /* Stack elements vertically */
+  justify-content: center; /* Center the content vertically */
+  align-items: center; /* Center the content horizontally */
+  min-height: 100vh;
+  background-color: #f0f0f0; /* Light background color */
+  padding-top: 20px; /* Add some padding at the top */
+}
+
+/* Header styling */
+header {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 20px; /* Adds space between the header and the form */
+}
+
+h1 {
+  font-size: 32px;
+  color: #333;
+  margin: 0;
+}
+
+/* Form container styling */
+form {
+  background-color: #fff; /* White background for the form */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px; /* Limits the form width */
+}
+
+/* Styling for labels */
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Styling for input fields */
+input[type="text"] {
+  width: 100%; /* Full width of the container */
+  padding: 10px;
+  margin-bottom: 15px; /* Space between the fields */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Styling for the submit button */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50; /* Green color */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #45a049; /* Darker green when hovered */
+}
+
+/* Footer styles */
+footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+footer a {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 16px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Custom Object Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #eaeaea;
+}
+
+/* Optional: Style the links in the footer differently when displayed on the table page */
+footer a {
+  color: #007bff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
